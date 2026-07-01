@@ -1,0 +1,9 @@
+<?php include __DIR__ . '/includes/header.php'; ?>
+<?php include __DIR__ . '/includes/hero2.php'; ?>
+<?php include __DIR__ . '/includes/welcome.php'; ?>
+<?php include __DIR__ . '/includes/manufacturing-strength.php'; ?>
+<?php include __DIR__ . '/includes/products.php'; ?>
+<?php include __DIR__ . '/includes/certifications.php'; ?>
+<?php include __DIR__ . '/includes/Industries.php'; ?>
+<?php include __DIR__ . '/includes/downloads.php'; ?>
+<?php include __DIR__ . '/includes/footer.php'; ?>

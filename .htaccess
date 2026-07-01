@@ -1,0 +1,18 @@
+RewriteEngine On
+Options -Indexes
+
+# IMPORTANT: set base path
+# RewriteBase /development/jswpl/
+
+RewriteRule ^products/?$ products.php [L]
+
+# Do not rewrite existing files or directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Rewrite clean URLs to .php
+#RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.php [L]
+RewriteRule ^(.+)$ $1.php [L]
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the “PHP” package.
+# php -- END cPanel-generated handler, do not edit

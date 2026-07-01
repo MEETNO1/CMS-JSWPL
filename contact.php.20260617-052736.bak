@@ -1,0 +1,107 @@
+<?php
+$meta_title = 'Contact J&S Wirelinks Pvt. Ltd. | Engineered Connectivity Manufacturer India';
+$meta_description = 'Get in touch with J&S Wirelinks Pvt. Ltd. for engineered connectivity solutions, partnerships, and enquiries.';
+$meta_keywords = 'contact jswpl, engineered connectivity, wire harness manufacturer india';
+
+require __DIR__ . '/includes/header.php';
+?>
+<!-- Hero Section -->
+<section class="relative h-[30vh] min-h-[240px] flex items-center">
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+        <img
+            src="<?= BASE_URL ?>/assets/images/hero-slide-2.png"
+            alt="Contact J&S Wirelinks Pvt. Ltd."
+            class="w-full h-full object-cover" />
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/65"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-6xl mx-auto px-6 text-white">
+        <h1 class="text-3xl md:text-4xl font-bold">
+            Contact Us
+        </h1>
+    </div>
+</section>
+
+<!-- Contact Content -->
+<section class="bg-white py-16">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+        <p class="text-lg text-gray-700 leading-relaxed mb-8">
+            Whether you are exploring a new requirement, evaluating a partnership,
+            or seeking technical support, connect with the <strong>J&S Wirelinks Pvt. Ltd.</strong> team
+            to discuss how we can engineer dependable connections for your systems.
+        </p>
+
+        <!-- Contact Section -->
+<div class="mt-10">
+    <div class="max-w-6xl mx-auto px-6">
+
+        <div class="grid md:grid-cols-2 gap-10 items-center bg-white rounded-lg p-6">
+
+            <!-- Left Image -->
+            <div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-6">
+                    Contact Information
+                </h3>
+
+                <ul class="space-y-6 text-gray-700 text-sm">
+
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-phone text-[#0170C3] mt-1"></i>
+                        <a href="tel:+917840084603" class="hover:text-blue-500">
+                            +91-7840084603
+                        </a>
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-envelope text-[#0170C3] mt-1"></i>
+                        <a href="mailto:sales@jswpl.com" class="hover:text-blue-500">
+                            sales@jswpl.com
+                        </a>
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot text-[#0170C3] mt-1"></i>
+                        <span>
+                            D-37, Sector-59, Noida, Uttar Pradesh, 201307, INDIA
+                        </span>
+                    </li>
+
+                </ul>
+            </div>
+            
+            <!-- Right Content -->
+            <div>
+                <img src="assets/images/contact-1.webp"
+                     alt="Contact J&S Wirelinks"
+                     class="rounded-xl shadow-lg w-full h-full object-cover">
+            </div>
+
+        </div>
+
+    </div>
+</div>
+    </div>
+
+</section>
+<div class="text-center mb-6">
+    <h2 class="text-2xl font-bold text-gray-900">Our Location</h2>
+</div>
+<!-- Location Map -->
+<section class="w-full mt-16">
+    <div class="w-full h-[400px] md:h-[450px] overflow-hidden shadow-md">
+        <iframe
+            class="w-full h-full border-0"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=J%26S%20Wirelinks%20Pvt.%20Ltd,%20D-37,%20D%20Block,%20Sector%2059,%20Noida,%20Uttar%20Pradesh%20201309&output=embed">
+        </iframe>
+    </div>
+</section>
+
+<!-- Footer -->
+<?php include __DIR__ . '/includes/footer.php'; ?>
